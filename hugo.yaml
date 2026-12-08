@@ -23,3 +23,6 @@ menu:
     - name: Галерея
       pageRef: /gallery
       weight: 30
+    - name: Видео
+      pageRef: /video
+      weight: 32
